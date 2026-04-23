@@ -26,12 +26,12 @@ export default function Products() {
 
     const [currentIndex, setCurrentIndex] = useState(0);
 
-    const prevSlide = () => {
-        ((prev) => (prev === 0 ? daftarProduk.length - 1 : prev - 1));
+    const prevSlide = (): void => {
+        setCurrentIndex((prev: number) => (prev === 0 ? daftarProduk.length - 1 : prev - 1));
     };
 
-    const nextSlide = () => {
-    setCurrentIndex((prev) => (prev === daftarProduk.length - 1 ? 0 : prev + 1));
+    const nextSlide = (): void => {
+        setCurrentIndex((prev: number) => (prev === daftarProduk.length - 1 ? 0 : prev + 1));
     };
 
     return (<section 
